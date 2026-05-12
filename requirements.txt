@@ -1,0 +1,12 @@
+# Core dependencies for MIP solving
+ortools>=9.5.2237
+highspy>=1.11.0
+boto>=2.49.0
+
+# SAT solving dependencies
+z3-solver>=4.15.1.0
+psutil>=7.0.0
+
+# Scientific computing (likely needed by your SAT solvers)
+numpy>=1.24.0
+scipy>=1.10.0
